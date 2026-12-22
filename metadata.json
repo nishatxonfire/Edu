@@ -1,0 +1,6 @@
+{
+  "name": "Ns-Exam-Paper",
+  "description": "Ns-Exam-Paper — লোকাল স্টোরেজ ভিত্তিক পূর্ণাঙ্গ প্রশ্নপত্র ও রেজাল্ট শীট মেকার",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

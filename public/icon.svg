@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="86" y="74" width="340" height="364" rx="34" fill="#ffffff" fill-opacity="0.14"/>
+  <rect x="112" y="100" width="288" height="312" rx="22" fill="#ffffff"/>
+  <rect x="150" y="142" width="120" height="16" rx="8" fill="#dbeafe"/>
+  <rect x="150" y="174" width="212" height="12" rx="6" fill="#e5e7eb"/>
+  <rect x="150" y="344" width="176" height="12" rx="6" fill="#e5e7eb"/>
+  <rect x="150" y="370" width="124" height="12" rx="6" fill="#e5e7eb"/>
+  <text x="256" y="294" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="112" font-weight="800" fill="#1e40af" letter-spacing="-4">Ns</text>
+</svg>
